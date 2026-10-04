@@ -3,7 +3,7 @@
 ## Unreleased
 
 Full refactor and UI overhaul. The command surface, on-disk paths, service
-identifiers and launchd label are unchanged; see *Breaking changes* for the two
+identifiers and launchd label are unchanged; see _Breaking changes_ for the two
 deliberate exceptions.
 
 ### Action required after upgrading
